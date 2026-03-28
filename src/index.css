@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    @apply bg-stone-50 text-forest-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-white font-condensed font-semibold tracking-wide text-sm uppercase px-6 py-3 rounded-sm transition-all duration-200 shadow-md hover:shadow-lg;
+  }
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-white/50 hover:border-gold-400 text-white hover:text-gold-300 font-condensed font-semibold tracking-wide text-sm uppercase px-6 py-3 rounded-sm transition-all duration-200;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 border border-forest-700 hover:bg-forest-700 text-forest-800 hover:text-white font-condensed font-semibold tracking-wide text-sm uppercase px-6 py-3 rounded-sm transition-all duration-200;
+  }
+  .section-label {
+    @apply font-condensed font-semibold tracking-[0.15em] uppercase text-gold-600 text-xs;
+  }
+  .section-heading {
+    @apply font-display text-3xl md:text-4xl text-forest-900 leading-tight;
+  }
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-stone-100 hover:shadow-md transition-shadow duration-200;
+  }
+}
+
+@layer utilities {
+  .animate-fade-up {
+    animation: fadeUp 0.7s ease forwards;
+  }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
